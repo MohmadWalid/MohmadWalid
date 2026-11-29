@@ -18,7 +18,7 @@ Software engineer with a strong background in backend engineering, and a CSE stu
 ## Experience
 
 - **Oracle Developer Trainee**, Guru Hits · Sep 2026 – Present
-  Oracle SQL, PL/SQL, APEX, and REST APIs. Capstone: HR Self-Service Portal.
+  Oracle SQL, PL/SQL, APEX, and REST APIs. Capstone: HR Portal.
 - **Backend Engineer Intern**, Teradevelopers · Jul 2026 – Aug 2026
   Bagisto (Laravel) e-commerce: Daftra ERP sync, OTO shipping API, Paymob payments.
 
