@@ -2,7 +2,7 @@
 
 # Mohamad Walid Bader
 
-**Backend Engineer · Laravel & PHP · E-JUST CSE '27**
+**Software Engineer (Backend) · PHP/Laravel · Oracle PL/SQL · Python · CSE @EJUST**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mohamadwalid/)
 [![Email](https://img.shields.io/badge/Email-mohmadwalid2003@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:mohmadwalid2003@gmail.com)
@@ -11,43 +11,63 @@
 
 ---
 
-Backend engineer with two live shipped apps — a freelance medical membership platform and an AI-powered job board. Seeking software engineering internships and entry-level backend roles.
+Software engineer with a strong background in backend engineering, and a CSE student @EJUST. I've built e-commerce integrations, a live membership platform, an AI-powered job board, and an Oracle APEX HR portal. Open to software engineering and backend internships and junior roles.
+
+---
+
+## Experience
+
+- **Oracle Developer Trainee**, Guru Hits · Sep 2026 – Present
+  Oracle SQL, PL/SQL, APEX, and REST APIs. Capstone: HR Self-Service Portal.
+- **Backend Engineer Intern**, Teradevelopers · Jul 2026 – Aug 2026
+  Bagisto (Laravel) e-commerce: Daftra ERP sync, OTO shipping API, Paymob payments.
 
 ---
 
 ## Tech Stack
 
-**Backend:** Laravel 12 · PHP · REST APIs · MySQL · MariaDB · RBAC · Eloquent ORM
+**Backend:** PHP · Laravel 12 · REST APIs · Eloquent ORM · RBAC · Laravel Queues
 
-**AI & Async:** Groq API · FAISS · Laravel Queues · RAG · LLM Integration
+**Databases:** MySQL · MariaDB · Oracle SQL · PL/SQL
 
-**DevOps:** Docker · Git · WSL/Linux · Railway · Hostinger
+**Oracle:** Oracle APEX · ORDS · OAuth 2.0
 
-**Languages:** PHP · Python · C · C++
+**AI:** Python · RAG · FAISS · Groq API · LLM Integration
+
+**Tools:** Docker · Git · Linux/WSL · Hostinger
+
+**Languages:** PHP · Python · SQL · C · C++
 
 ---
 
 ## Projects
 
 **[AI System for Customer Support Call Evaluation](https://github.com/Mohamed-Makram47/AI-system-for-customer-support-call-evaluation)**
-`Python · FAISS · Llama 4 Scout · Groq` · Graduation Project · Feb 2026 – Present
-5-phase pipeline that evaluates banking support calls against 78 policy manuals. My contribution: Phase 4 & 5 — RAG compliance engine + weighted scoring rubric (0–100) with violations list and suggested phrasing.
+`Python · RAG · FAISS · Llama 4 Scout · Groq` · Graduation Project · Feb 2026 – Present
+5-phase pipeline that evaluates banking support calls against 78 policy manuals. My part: Phases 4 and 5, the RAG compliance engine and a weighted scoring rubric (0 to 100) with a violations list and suggested phrasing.
+Our team co-authored a paper on the intent classification part, accepted at JAC-ECC 2026.
 
 ---
 
-**[Shaghlni — Job Board & Admin Management System](https://github.com/MohmadWalid/Job-board-summer_project_laravel_2025)**
-`Laravel 12 · Docker · MariaDB · Railway` · [Job Board](https://job-app.up.railway.app/) · [Back Office](https://job-backoffice.up.railway.app/login)
-Solo-built dual-portal app from zero to live — RBAC, token auth, AI scoring via Groq API + Laravel Queues, Dockerized dev environment.
+**[HR Self-Service Portal](LINK-TO-REPO)**
+`Oracle APEX · PL/SQL · ORDS · OAuth 2.0` · Guru Hits Capstone · Sep – Nov 2026
+HR web app with leave, attendance, and self-service modules, plus a REST API protected with OAuth 2.0. All business rules live in PL/SQL packages. Syncs public holidays and currency rates from external APIs.
 
 ---
 
-**[Egyptian Sleep Society — Membership Platform](https://egyptiansleepsociety.com/en)**
+**[Shaghlni: Job Board Platform](https://github.com/MohmadWalid/Job-board-summer_project_laravel_2025)**
+`Laravel 12 · MariaDB · Docker` · Aug 2025 – May 2026
+Solo-built dual-portal app (Job Seeker Portal + Admin Back Office) with RBAC, AI application scoring via Groq API and Laravel Queues, and a Dockerized setup.
+
+---
+
+**[Egyptian Sleep Society: Membership Platform](https://egyptiansleepsociety.com/en)**
 `Laravel · PHP · MySQL · Hostinger` · Freelance · Mar – Apr 2026
-Backend developer on a team; delivered a bilingual (AR/EN) membership platform with three-tier roles, two-step onboarding, and a content-gated admin panel.
+Built with a teammate: a live bilingual (AR/EN) membership platform with three user roles, two-step onboarding, and a content-gated admin panel.
 
 ---
 
 ## Quick Facts
 
-- ECPC 2024 — Ranked 52nd / 414 teams (top 12.6%)
-- Mentored by Hassan Ibrahim, Principal SWE at Foodics
+- Paper accepted at JAC-ECC 2026 (co-author)
+-
