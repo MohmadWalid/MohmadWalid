@@ -70,4 +70,4 @@ Built with a teammate: a live bilingual (AR/EN) membership platform with three u
 ## Quick Facts
 
 - Paper accepted at JAC-ECC 2026 (co-author)
--
+- ECPC 2024: ranked 52nd of 414 teams (top 12.6%)
