@@ -42,29 +42,19 @@ Software engineer with a strong background in backend engineering, and a CSE stu
 
 ## Projects
 
-**[AI System for Customer Support Call Evaluation](https://github.com/Mohamed-Makram47/AI-system-for-customer-support-call-evaluation)**
-`Python · RAG · FAISS · Llama 4 Scout · Groq` · Graduation Project · Feb 2026 – Present
-5-phase pipeline that evaluates banking support calls against 78 policy manuals. My part: Phases 4 and 5, the RAG compliance engine and a weighted scoring rubric (0 to 100) with a violations list and suggested phrasing.
-Our team co-authored a paper on the intent classification part, accepted at JAC-ECC 2026.
+**[AI System for Customer Support Call Evaluation](https://github.com/Mohamed-Makram47/AI-system-for-customer-support-call-evaluation)** · `Python · RAG · FAISS`
+Graduation project. AI pipeline that scores banking support calls. My part: RAG compliance engine and scoring. Paper accepted at JAC-ECC 2026.
 
----
+**[HR Self-Service Portal](LINK-TO-REPO)** · `Oracle APEX · PL/SQL · ORDS`
+HR web app with leave, attendance, and an OAuth 2.0 REST API. Guru Hits capstone.
 
-**[HR Self-Service Portal](LINK-TO-REPO)**
-`Oracle APEX · PL/SQL · ORDS · OAuth 2.0` · Guru Hits Capstone · Sep – Nov 2026
-HR web app with leave, attendance, and self-service modules, plus a REST API protected with OAuth 2.0. All business rules live in PL/SQL packages. Syncs public holidays and currency rates from external APIs.
+**[Shaghlni: Job Board Platform](https://github.com/MohmadWalid/Job-board-summer_project_laravel_2025)** · `Laravel 12 · Docker`
+Dual-portal job board with AI application scoring.
 
----
+**[Egyptian Sleep Society: Membership Platform](https://egyptiansleepsociety.com/en)** · `Laravel · MySQL`
+Freelance, built with a teammate. Live bilingual membership platform.
 
-**[Shaghlni: Job Board Platform](https://github.com/MohmadWalid/Job-board-summer_project_laravel_2025)**
-`Laravel 12 · MariaDB · Docker` · Aug 2025 – May 2026
-Solo-built dual-portal app (Job Seeker Portal + Admin Back Office) with RBAC, AI application scoring via Groq API and Laravel Queues, and a Dockerized setup.
-
----
-
-**[Egyptian Sleep Society: Membership Platform](https://egyptiansleepsociety.com/en)**
-`Laravel · PHP · MySQL · Hostinger` · Freelance · Mar – Apr 2026
-Built with a teammate: a live bilingual (AR/EN) membership platform with three user roles, two-step onboarding, and a content-gated admin panel.
-
+See each repo for full details, or my [LinkedIn](https://www.linkedin.com/in/mohamadwalid/).
 ---
 
 ## Quick Facts
