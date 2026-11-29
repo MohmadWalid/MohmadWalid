@@ -45,7 +45,7 @@ Software engineer with a strong background in backend engineering, and a CSE stu
 **[AI System for Customer Support Call Evaluation](https://github.com/Mohamed-Makram47/AI-system-for-customer-support-call-evaluation)** · `Python · RAG · FAISS`
 Graduation project. AI pipeline that scores banking support calls. My part: RAG compliance engine and scoring. Paper accepted at JAC-ECC 2026.
 
-**[HR Self-Service Portal](LINK-TO-REPO)** · `Oracle APEX · PL/SQL · ORDS`
+**[HR Portal](LINK-TO-REPO)** · `Oracle APEX · PL/SQL · ORDS`
 HR web app with leave, attendance, and an OAuth 2.0 REST API. Guru Hits capstone.
 
 **[Shaghlni: Job Board Platform](https://github.com/MohmadWalid/Job-board-summer_project_laravel_2025)** · `Laravel 12 · Docker`
